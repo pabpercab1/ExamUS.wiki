@@ -50,3 +50,6 @@ We will follow the same procedure as we follow to create a professor above: you 
 
 >[!WARNING]
 >Do not worry if you don't see associated exams at the bottom yet, this section updates automatically when you assign a Course to an Exam.
+
+>[!CAUTION]
+>You won't see any professors in the multi-selection menu until you've added them using the Professor tab. Refer to [Add a Professor](https://github.com/pabpercab1/ExamUS/wiki#adding-a-professor-first).
