@@ -97,3 +97,14 @@ In the 3 different tabs of the app, you have a search box at the top that you ca
 
 <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/d56f0791-2d8e-4be4-a3e8-1af5d0cd749c" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/9c76ee9f-30df-427e-9d57-4e36cc87ced8" alt="Step 2 View" width="250" />
 
+## Deleting content
+
+In this section, you will see how to delete the content you have created in the app. 
+
+### Deleting the topics
+
+You have two different methods to delete Topics inside an Exam:
+
+1. In the Exam details view, you can see a small edit button in the Topics section. If you press it, a rounded red icon with a minus sign will appear next to each topic. You can press this icon and then select 'delete' to remove a topic. As well as in the re-ordering section [Add a Professor](https://github.com/pabpercab1/ExamUS/wiki#adding-a-professor-first).
+
+
