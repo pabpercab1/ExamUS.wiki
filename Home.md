@@ -35,10 +35,16 @@ To be able to use all the features of the app, the first step is to create a Pro
 
 ### Adding a course
 
-We will follow the same procedure as we follow to create a professor above: you can go first to the Course tab, then click on the plus icon (+) and then add the data for the course. You can also change the title in the same way as the name of the Professor.
+We will follow the same procedure as we follow to create a professor above: you can go first to the Course tab, then click on the plus icon (+) and then add the data for the course. You can also change the title in the same way as the name of the Professor. In the Courses you can also set a Colour and selects the Professors of that Course.
 
->[!NOTE]
+>[!TIP]
 >1. Navigate to the Course tab.
 >2. Click on the plus icon (+) to add a new Course.
 >3. Rename them by clicking on the top bar and selecting "Rename". Update the title of your new Course.
->4. Add the rest of the data below the title.
+>4. Add the rest of the data below the title, including the colour.
+>5. Select the Professors related to that Course.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/aacdd7e1-3d70-4d5e-bab8-c4a15afb5adb" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/4724a4f5-bf3e-4ca9-9469-c4dd3ac6ea97" alt="Step 2 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/b0e0ee8f-52db-4172-8a4c-361cc54c9cd7" alt="Step 3 View" width="250" />
+
+>[!WARNING]
+>Do not worry if you don't see associated exams at the bottom yet, this section updates automatically when you assign a Course to an Exam.
