@@ -54,7 +54,7 @@ We will follow the same procedure as we follow to create a professor above: you 
 >[!CAUTION]
 >You won't see any professors in the multi-selection menu until you've added them using the Professor tab. Refer to [Add a Professor](https://github.com/pabpercab1/ExamUS/wiki#adding-a-professor-first).
 
-***
+## Creating Exams
 
 ### Adding an exam
 
