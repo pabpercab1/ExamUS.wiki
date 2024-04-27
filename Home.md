@@ -114,7 +114,9 @@ You have two different methods to delete Topics inside an Exam:
 
 ### Deleting Exams, Courses or Professors
 
-These three sections follow the same delete process. You have two different options to delete the data inside these three tabs:
+These three sections follow the same deletion process. You have two different options to delete the data inside these three tabs:
+
+1. 
 
 >[!WARNING]
 >If you delete a Course, all the Exams related to it will be deleted to
