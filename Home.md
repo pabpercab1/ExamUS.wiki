@@ -22,7 +22,7 @@ When you enter the app for the first time you will see 3 different windows "Exam
 
 To be able to use all the features of the app, the first step is to create a Professor and a Course. You will not be able to create an Exam at first because you will need a created instance of Course for any Exam created. To do so, you can go first to the Professor tab, then click on the plus icon (+) and then add the data for the professor, such as the name and the email address. When creating a new Professor you should see a top bar that you can click, a pop-up will show saying "Rename", click on that to change the name to your new Professor. Below you can add their email address.
 
->[!NOTE]
+>[!TIP]
 >1. Navigate to the Professor tab.
 >2. Click on the plus icon (+) to add a new Professor.
 >3. Rename them by clicking on the top bar and selecting "Rename". Update the name of your new Professor.
