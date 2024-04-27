@@ -1,6 +1,14 @@
 Welcome to the ExamUS wiki! On this page, we will explain how to use the app as a step-by-step guide to take advantage of all the features of the app itself.
 
+***
+
 # Manual
+
+## Localise where you have installed the app
+
+Once installed, you should have the ExamUS app on your home screen. Click on that to get started. Maybe the first time can take a little bit of time to load. Do not worry, the app is creating the database for you. In the meantime, you can admire the wonderful loading screen.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/3de47651-78d5-4412-bbd6-63483e371581" alt="icon View" width="200" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/b225e2ea-942e-4662-adc1-140fff548a13" alt="load View" width="200" />
 
 ## Entering the app for the first time
 
