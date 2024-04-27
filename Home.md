@@ -109,3 +109,21 @@ You have two different methods to delete Topics inside an Exam:
 2. You can delete a topic instantly by swiping left on it:
 
 <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/7d7bcb8d-22c9-48cd-a364-d8ae70b5a774" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/91adef14-8168-493e-b10d-5f5b045e5fa7" alt="Step 2 View" width="250" />
+
+***
+
+### Deleting Exams, Courses or Professors
+
+These three sections follow the same delete process. You have two different options to delete the data inside these three tabs:
+
+>[!WARNING]
+>If you delete a Course, all the Exams related to it will be deleted to
+>
+><img src="https://github.com/pabpercab1/ExamUS/assets/72883992/88d30cc3-a209-4b00-9659-432367bd6c83" alt="Step 1 View" width="250" />
+
+## Dark Mode
+
+When you change your device settings to Dark Mode, the app will automatically adjust and display its interface in Dark Mode as well.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/164f0ae8-4045-428b-9d8f-b53ddff4a046" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/70825a63-3906-45d6-a70b-1414dd5a0f3e" alt="Step 2 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/e14ec867-324d-4d4c-a513-b7bdebdf5aa7" alt="Step 3 View" width="250" />
+
