@@ -72,4 +72,4 @@ First, you have to go to the Exam tab. Then click on the plus icon (+) and then 
 
 
 >[!CAUTION]
->You won't see any courses in the dropdown menu until you've added them using the Course tab. Refer to [Add a Course](https://github.com/pabpercab1/ExamUS/wiki#adding-a-course).
+>To create a valid Exam you have to link it to a valid Course. You won't see any courses in the dropdown menu until you've added them using the Course tab. Refer to [Add a Course](https://github.com/pabpercab1/ExamUS/wiki#adding-a-course).
