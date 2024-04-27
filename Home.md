@@ -116,10 +116,17 @@ You have two different methods to delete Topics inside an Exam:
 
 These three sections follow the same deletion process. You have two different options to delete items inside these three tabs:
 
-1. At the top of each page, you can see a small edit button next to the plus one. If you press it, a rounded red icon with a minus sign will appear next to each item in the list.
+**1.** At the top of each page, you can see a small edit button next to the plus one. If you press it, a rounded red icon with a minus sign will appear next to each item in the list. You can press this icon and then select 'delete' to remove an item.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/bba4d792-bd5d-4767-b591-c5c92302ec12" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/97ccfca9-01b9-4bc2-a936-696f07785d31" alt="Step 2 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/afeef9b8-45ea-422a-85ac-bda95606e7a4" alt="Step 3 View" width="250" />
+
+**2.** You can delete an item instantly by swiping left on it.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/cb35c5c5-bdfe-4bec-9cad-81b86db079c5" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/8de1e67b-7906-4a93-8f39-e8dbadabd273" alt="Step 2 View" width="250" />
+
 
 >[!WARNING]
->If you delete a Course, all the Exams related to it will be deleted to
+>If you delete a Course, all the Exams related to it will be deleted too.
 >
 ><img src="https://github.com/pabpercab1/ExamUS/assets/72883992/88d30cc3-a209-4b00-9659-432367bd6c83" alt="Step 1 View" width="250" />
 
