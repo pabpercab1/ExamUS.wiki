@@ -82,6 +82,15 @@ In the Home tab, you can see all the exams so far you have created. These exams 
 
 <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/8a2ec1c6-bd6a-4f1e-b935-8de6546b489e" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/c4de38b8-db28-4df0-b32d-c25c5d0612a5" alt="Step 2 View" width="250" />
 
+***
+
+### Re-ordering the topics
+
+In the details view of the Exam, you can see a little edit button in the Topics section. If you press that, you can long-press to the topics and re-order them in the order you like the most.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/7d7bcb8d-22c9-48cd-a364-d8ae70b5a774" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/0daef3c1-d38a-4d07-a5d9-0533cc21eb72" alt="Step 2 View" width="250" />
+
+
 ## Searching content
 
 In the 3 different tabs of the app, you have a search box at the top that you can use to search for the different Exams, Courses or Professors.
