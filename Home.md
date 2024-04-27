@@ -114,9 +114,9 @@ You have two different methods to delete Topics inside an Exam:
 
 ### Deleting Exams, Courses or Professors
 
-These three sections follow the same deletion process. You have two different options to delete the data inside these three tabs:
+These three sections follow the same deletion process. You have two different options to delete items inside these three tabs:
 
-1. 
+1. At the top of each page, you can see a small edit button next to the plus one. If you press it, a rounded red icon with a minus sign will appear next to each item in the list.
 
 >[!WARNING]
 >If you delete a Course, all the Exams related to it will be deleted to
