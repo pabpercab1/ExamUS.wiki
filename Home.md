@@ -58,7 +58,7 @@ We will follow the same procedure as we follow to create a professor above: you 
 
 ### Adding an exam
 
-First, you have to go to the Exam tab. Then click on the plus icon (+) and then add the data for the exam. You can also change the title in the same way as the name of the Professor & Course. Here you must also select the Course that belongs to the Exam that you are creating. In the section below, there is a To-Do list, where you can add the items you want to review for the exam. When you have decided on the title for a To-Do item, you can press the 'Enter' key on your keyboard, or press the + icon next to the item title. You can also check them when you consider they're done.
+First, you have to go to the Exam tab. Then click on the plus icon (+) and then add the data for the exam. You can also change the title in the same way as the name of the Professor & Course. Here you must also select the Course that belongs to the Exam that you are creating. In the section below, there is a To-Do list, where you can add the items you want to review for the exam. When you have decided on the title for a To-Do item, you can press the 'Enter' key on your keyboard, or press the + icon next to the item's title. You can also check them when you consider they're done.
 
 >[!TIP]
 >1. Navigate to the Exam tab.
