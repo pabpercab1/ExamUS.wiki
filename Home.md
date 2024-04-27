@@ -73,3 +73,15 @@ First, you have to go to the Exam tab. Then click on the plus icon (+) and then 
 
 >[!CAUTION]
 >To create a valid Exam you have to link it to a valid Course. You won't see any courses in the dropdown menu until you've added them using the Course tab. Refer to [Add a Course](https://github.com/pabpercab1/ExamUS/wiki#adding-a-course).
+
+***
+
+### Ordering the exams
+
+In the Home tab, you can see all the exams so far you have created. These exams are ordered by the date, so you can view the next ones at a glance. However, sometimes it is more convenient to see all the exams ordered by name. You can click in the two arrows icon next to the + one, to set the order to display the exams.
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/8a2ec1c6-bd6a-4f1e-b935-8de6546b489e" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/c4de38b8-db28-4df0-b32d-c25c5d0612a5" alt="Step 2 View" width="250" />
+
+## Searching content
+
+
