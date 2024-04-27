@@ -33,6 +33,8 @@ To be able to use all the features of the app, the first step is to create a Pro
 >[!WARNING]
 >Do not worry if you don't see associated courses yet, this section updates automatically when you assign a Professor to a Course.
 
+***
+
 ### Adding a course
 
 We will follow the same procedure as we follow to create a professor above: you can go first to the Course tab, then click on the plus icon (+) and then add the data for the course. You can also change the title in the same way as the name of the Professor. In the Courses you can also set a Colour and selects the Professors of that Course.
