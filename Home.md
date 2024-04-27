@@ -106,5 +106,6 @@ In this section, you will see how to delete the content you have created in the 
 You have two different methods to delete Topics inside an Exam:
 
 1. In the Exam details view, you can see a small edit button in the Topics section. If you press it, a rounded red icon with a minus sign will appear next to each topic. You can press this icon and then select 'delete' to remove a topic. As well as in the re-ordering section [Re-ordering the topics](https://github.com/pabpercab1/ExamUS/wiki#re-ordering-the-topics).
+2. You can delete a topic instantly by swiping left on it:
 
-
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/7d7bcb8d-22c9-48cd-a364-d8ae70b5a774" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/91adef14-8168-493e-b10d-5f5b045e5fa7" alt="Step 2 View" width="250" />
