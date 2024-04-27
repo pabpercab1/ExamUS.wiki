@@ -18,7 +18,17 @@ When you enter the app for the first time you will see 3 different windows "Exam
 
 ## Creating your first Professors and Courses
 
-To be able to use all the features of the app, the first step is to create a Professor and a Course. You will not be able to create an Exam at first because you will need a created instance of Course for any Exam created. To do so, you can go first to the Professor tab, then click on the plus icon (+) and then add the data for the professor, such as the name and the email address. When creating a new Professor you should see a top bar that you can click, a pop-up will show saying "Rename", click on that to change the name to your new Professor. Below you can add his/her email address. Do not worry if you don't see associated courses yet, this section updates automatically when you assign a Professor to a Course.
+To be able to use all the features of the app, the first step is to create a Professor and a Course. You will not be able to create an Exam at first because you will need a created instance of Course for any Exam created. To do so, you can go first to the Professor tab, then click on the plus icon (+) and then add the data for the professor, such as the name and the email address. When creating a new Professor you should see a top bar that you can click, a pop-up will show saying "Rename", click on that to change the name to your new Professor. Below you can add their email address. Do not worry if you don't see associated courses yet, this section updates automatically when you assign a Professor to a Course.
+
+
+
+
+>[!NOTE]
+>**To sum up:**
+>1. Navigate to the Professor tab.
+>2. Click on the plus icon (+) to add a new Professor.
+>3. Rename them by clicking on the top bar and selecting "Rename". Update the name of your new Professor.
+>4. Add the professor's email address below the name.
 
 <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/d4d76f5b-4ecd-4852-ab80-5b5f4fdf25e8" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/08f86ca7-b85f-4459-b174-525f64eba0bf" alt="Step 2 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/cf91e7cf-549f-4954-b9e9-f35288957144" alt="Step 3 View" width="250" />
 
