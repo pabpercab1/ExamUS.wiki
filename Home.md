@@ -58,7 +58,7 @@ We will follow the same procedure as we follow to create a professor above: you 
 
 ### Adding an exam
 
-First, you have to go to the Exam tab. Then click on the plus icon (+) and then add the data for the exam. You can also change the title in the same way as the name of the Professor & Course. Here you must also select the Course that belongs to the Exam that you are creating. In the section below, there is a To-Do list, where you can add the items you want to review for the exam. You can check them when you consider they're done.
+First, you have to go to the Exam tab. Then click on the plus icon (+) and then add the data for the exam. You can also change the title in the same way as the name of the Professor & Course. Here you must also select the Course that belongs to the Exam that you are creating. In the section below, there is a To-Do list, where you can add the items you want to review for the exam. When you have decided on the title for a To-Do item, you can press the 'Enter' key on your keyboard, or press the + icon next to the item title. You can also check them when you consider they're done.
 
 >[!TIP]
 >1. Navigate to the Exam tab.
@@ -66,3 +66,6 @@ First, you have to go to the Exam tab. Then click on the plus icon (+) and then 
 >3. Rename them by clicking on the top bar and selecting "Rename". Update the title of your new Exam.
 >4. Add the rest of the data below the title, including the Session and Course that belongs to.
 >5. Create your To-Do list for that Exam.
+
+
+<img src="https://github.com/pabpercab1/ExamUS/assets/72883992/3b00a586-7e77-4bc1-96d0-3091573217fd" alt="Step 1 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/35fe158f-2d9e-483c-9fff-b43e7d7abdad" alt="Step 2 View" width="250" /> <img src="https://github.com/pabpercab1/ExamUS/assets/72883992/ed0ec6cf-6e57-427e-bcc0-c44cb086fa1e" alt="Step 3 View" width="250" />
